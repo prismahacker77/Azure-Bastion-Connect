@@ -1,0 +1,75 @@
+# PowerShell
+*.ps1xml
+*.dll-Help.xml
+*-help.xml
+
+# Compiled files
+*.exe
+*.dll
+*.pdb
+
+# Package directories
+packages/
+*.nupkg
+
+# Build outputs
+bin/
+obj/
+out/
+build/
+
+# PowerShell module artifacts
+*.psm1.xml
+*.psd1.xml
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Log files
+*.log
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# SSH keys (security)
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+
+# Azure and cloud credentials
+*.publishsettings
+*.azureProfile
+azureProfile.json
+*.subscription
+.azure/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Testing artifacts
+TestResults/
+*.trx
+coverage/
+
+# OS-specific
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*~
